@@ -25,7 +25,7 @@
 
 <main class="doc">
   <h1>Privacy Policy</h1>
-  <p class="date">Effective November 25, 2026</p>
+  <p class="date">Effective November 30, 2026</p>
 
   <p>Alate ("we", "our", "the app") is a mobile application developed by <strong>Tessellate Studio</strong> that helps you predict whether clothing items will fit based on your body profile. This policy explains what data we collect, how we use it, and your rights.</p>
 
@@ -44,7 +44,7 @@
   <p><strong>Links on your clipboard.</strong> When you open the fit-check panel, the app looks at your clipboard to see whether it holds a link, so it can offer to check it. Your phone may show its own notice when it does. If the link is a shop's product page, the app sends the address of that page, without anything after a <code>?</code> or <code>#</code>, to our backend to look up the brand and the product's name, so the panel can say what the link is before you tap. Nothing else on your clipboard is sent: text that is not a link, and links that are not a shop's product page (a sign-in link, a document, an order page), stay on your phone. The lookup reads no photo, runs no fit check, and is neither stored nor logged. A fit check still runs only when you tap.</p>
 
   <h3>c) Fit Check History</h3>
-  <p>Results of your fit checks (<strong>the product's link</strong>, its name and image address, the fit score, warnings, the recommended size and timestamps) are stored locally on your device. If you sign in, your most recent fit checks (up to 100) are also stored in your account for cross-device sync, see section 1e, and that copy includes the product link, so the card can take you back to the item on any device you sign in on. It stays until you clear that card, clear your history, or delete your account.</p>
+  <p>Results of your fit checks (<strong>the product's link</strong>, its name and image address, the fit score, warnings, the recommended size and timestamps) are stored locally on your device, with the marks you put on them: whether you hearted the product as a favourite, which of its photos you starred to show first (that photo's address), and when you last changed each mark. If you sign in, your most recent fit checks (up to 100) are also stored in your account for cross-device sync, see section 1e, and that copy includes the product link and your heart and star marks, so the card can take you back to the item on any device you sign in on. It stays until you clear that card, clear your history, or delete your account.</p>
 
   <h3>d) Device Identifier</h3>
   <p>On first launch, the app generates a random UUID stored locally and includes it as an <code>X-Device-Id</code> header on backend requests. It is not an advertising ID and is never tied to your body profile. It is used for rate-limiting (to prevent abuse) and to route things you asked for back to this install: a slow store read finishing in the background (section 1b), a restock alert and its push notification (sections 1j and 1k), and (in a scrambled, per-product form) a size-range tap (section 1l). On its own it carries no name, email or account, but where you give us those for a feature it is stored in the same record: a restock alert keeps it next to your email and account id if you are signed in, an Advanced features request keeps it next to the email you gave (section 1n), and the push-token record keeps it next to your account id if you are signed in. That is why section 13 treats it as linked to you. It is regenerated if you reinstall the app.</p>
